@@ -7,7 +7,7 @@ Website portofolio statis dengan penekanan Full Stack & Mobile Developer. Tidak 
 - Profil, foto, dan penekanan Flutter / React / Node.js / TypeScript.
 - Skills & Approach: UI dan user flows, API dan data, debugging dan reliability.
 - Personal demo dashboard React: pencarian, filter status, pengurutan, detail proyek, dan empty state. Seluruh data demo fiktif.
-- Published Apps: Wellio, Tanami, dan One Sunnah, dengan ikon asli, tautan Google Play, dan source code bila tersedia.
+- Published Apps: Wellio, Tanami, One Sunnah, dan guBOX untuk Mac, dengan ikon asli, tautan Google Play atau GitHub, dan source code bila tersedia.
 - Pengalaman (delapan peran dengan tech stack), kontak email, LinkedIn, GitHub, dan CV PDF.
 
 ## Preview lokal

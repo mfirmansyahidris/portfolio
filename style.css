@@ -24,7 +24,7 @@
 
 .experience-row>span{display:block}.experience-stack{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:10px 0 0}.experience-stack li{font:.68rem var(--mono);color:#cfe4e6;background:#2d3a40;border:1px solid #43525a;border-radius:4px;padding:2px 8px}
 
-.published-grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.published-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
 
 /* Typography and hero, 2026-11-03: system sans body, serif display, one clear hero hierarchy. */
 :root{--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--display:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
